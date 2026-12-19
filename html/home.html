@@ -1,0 +1,29 @@
+<section id="homeView" class="child-view home-view d-flex flex-column justify-content-center align-items-center">
+    <div class="status-cards d-flex justify-content-center align-items-center">
+        <div class="status-item text-center">
+            <div class="status-box available d-flex justify-content-center align-items-center">
+                <span id="availableCount">25</span>
+            </div>
+            <p class="status-label">Rooms available</p>
+        </div>
+
+        <div class="status-item text-center">
+            <div class="status-box used d-flex justify-content-center align-items-center">
+                <span id="usedCount">0</span>
+            </div>
+            <p class="status-label">Rooms used</p>
+        </div>
+    </div>
+
+    <div class="instruction-container text-center">
+        <p id="instructionText" class="instruction-text">Scan a token to begin</p>
+        <small id="mlStatusHint" class="ml-hint d-block text-muted">Cargando modelo ML y cámara frontal...</small>
+    </div>
+
+    <div class="cam-strip">
+        <div class="cam-frame">
+            <video id="camVideo" playsinline autoplay muted></video>
+            <div id="proxIndicator" class="prox-badge">Lejos</div>
+        </div>
+    </div>
+</section>

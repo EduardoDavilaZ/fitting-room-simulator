@@ -1,0 +1,33 @@
+<section id="keypadView" class="child-view keypad-view">
+    <div class="keypad-container">
+        <div class="keypad-body">
+            <div class="numpad-grid">
+                <button type="button" class="num-key" data-digit="1">1</button>
+                <button type="button" class="num-key" data-digit="2">2</button>
+                <button type="button" class="num-key" data-digit="3">3</button>
+                <button type="button" class="num-key" data-digit="4">4</button>
+                <button type="button" class="num-key" data-digit="5">5</button>
+                <button type="button" class="num-key" data-digit="6">6</button>
+                <button type="button" class="num-key" data-digit="7">7</button>
+                <button type="button" class="num-key" data-digit="8">8</button>
+                <button type="button" class="num-key" data-digit="9">9</button>
+                <button type="button" class="num-key num-key-sm" id="clearKey">C</button>
+                <button type="button" class="num-key" data-digit="0">0</button>
+                <button type="button" class="num-key num-key-sm" id="backspaceKey">←</button>
+            </div>
+
+            <div class="center-display">
+                <div class="top-items-row">
+                    <span id="leftBoxLabel" class="box-caption">Cantidad: </span>
+                    <div id="enteredInfoText" class="items-input-box">0</div>
+                </div>
+                <div id="tokenYellowBox" class="token-yellow-box">1</div>
+            </div>
+
+            <div class="action-column d-flex flex-column justify-content-center">
+                <button type="button" id="closeBtn" class="action-btn">Cancelar</button>
+                <button type="button" id="finishBtn" class="action-btn">Finalizar</button>
+            </div>
+        </div>
+    </div>
+</section>
